@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.ArrowPop" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#8F86F3</item>
+        <item name="colorPrimaryVariant">#756CDF</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">#57C9F4</item>
+        <item name="colorOnSecondary">#17213B</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#8F86F3</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#ECECFF</item>
+        <item name="android:navigationBarColor">#ECECFF</item>
+        <item name="android:windowBackground">#F9F9FF</item>
+    </style>
+</resources>
